@@ -42,7 +42,7 @@ completely local.
 Clone the repository and run the installer:
 
 ```bash
-git clone <repository-url> thuum
+git clone https://github.com/olegedly/thuum.git thuum
 cd thuum
 ./install.sh
 ```
