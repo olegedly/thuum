@@ -1,0 +1,46 @@
+# Thuum configuration
+#
+# Read on every dictation. Changes to language, prompt, source, VAD, tray, and
+# notification settings take effect immediately; changes to model, device, or
+# compute_type reload the Whisper model on the next transcription.
+
+# Recognition language: a Whisper language code such as "en", or "auto".
+language = "en"
+
+# faster-whisper model name or Hugging Face id.
+model = "turbo"
+
+# CTranslate2 device and compute type. For a CPU-only machine use:
+# device = "cpu", compute_type = "int8".
+device = "cuda"
+compute_type = "default"
+
+# Whisper initial_prompt. Used as a style anchor for capitalization and
+# punctuation. Set to "" to disable.
+prompt = "Transcript of spoken English. Use correct capitalization, punctuation, and question marks."
+
+# PipeWire/PulseAudio source. @DEFAULT_SOURCE@ follows the current default mic.
+source = "@DEFAULT_SOURCE@"
+
+# Capture format sent to Whisper. 16 kHz mono PCM16 matches Whisper's input.
+sample_rate = 16000
+
+# Use Silero VAD to trim silence before decoding.
+vad_filter = true
+
+# Exit the worker after this many seconds of inactivity (0 disables).
+idle_timeout_seconds = 600
+
+# Show a notification once a recording reaches this many seconds. Recording
+# continues until stopped manually; there is no automatic stop.
+max_duration_notify_seconds = 300
+
+# How long notifications stay on screen, in milliseconds.
+notification_timeout_ms = 3000
+
+# Show a transient tray indicator while recording/transcribing.
+tray_enabled = true
+
+# Python interpreter with PyQt6 for the tray helper. Empty means auto-detect
+# (/usr/bin/python3, then python3/python on PATH).
+tray_python = ""

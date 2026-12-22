@@ -1,0 +1,4 @@
+# faster-whisper 1.2.1 calls av.open(metadata_errors=...), removed in PyAV 19.
+# Keep the PyAV 18.x pin until faster-whisper carries SYSTRAN/faster-whisper#1495.
+faster-whisper==1.2.1
+av==18.1.1
